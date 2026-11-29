@@ -1,10 +1,11 @@
 from selenium.webdriver.common.by import By
+from selenium.webdriver.remote.webdriver import WebDriver
 
 
 class MainPage:
     """Page Object для главной страницы магазина."""
 
-    def __init__(self, driver) -> None:
+    def __init__(self, driver: WebDriver) -> None:
         """
         Инициализировать главную страницу.
 
